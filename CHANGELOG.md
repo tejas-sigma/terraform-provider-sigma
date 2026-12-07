@@ -8,7 +8,7 @@ this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
-- `sigma_team_membership`: new optional `is_team_admin` to grant or revoke team admin status in place. When it's unset, the provider reports the current status and doesn't change it, so admins granted in the Sigma UI are kept on upgrade.
+- `sigma_team_membership`: new optional `is_team_admin` to grant or revoke team admin status in place. When it's unset, the provider reports the current status and doesn't change it, so admins granted in the Sigma UI are kept on upgrade. Removing the attribute doesn't revoke admin; set it to `false` instead.
 
 ### Changed
 
