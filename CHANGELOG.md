@@ -6,6 +6,10 @@ this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
 
+### Added
+
+- `sigma_team_membership`: new optional `is_team_admin` to grant or revoke team admin status in place. When it's unset, the provider reports the current status and doesn't change it, so admins granted in the Sigma UI are kept on upgrade.
+
 ### Changed
 
 - Docs: rewrote the README for end users, added a registry provider page with authentication, base URL, and rate limit sections, and corrected the `client_secret` state wording in the getting-started guide.
